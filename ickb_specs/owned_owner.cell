@@ -68,7 +68,7 @@ action melt_owned_owner(input owned: OwnedWithdrawal, input owner_cell: OwnerCel
 }
 
 lock owned_unlock(protected owned: OwnedWithdrawal, protected owner_cell: OwnerCell, lock_args expected_owner_args_hash: Hash,
-witness expected_owned_type_hash: Hash, witness expected_owner_tx_hash: Hash) -> bool {
+witness expected_owned_type_hash: Hash, witness expected_owner_tx_hash: Hash) {
     ckb::require_current_script_args_empty();
     let input = source::group_input(0);
     let owner_input = source::group_input(1);

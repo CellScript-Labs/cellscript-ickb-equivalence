@@ -140,7 +140,7 @@ fn valid_ratio(ckb_mul: u128, udt_mul: u128) -> bool {
     ((ckb_mul == 0) && (udt_mul == 0)) || ((ckb_mul > 0) && (udt_mul > 0))
 }
 
-lock order_owner(protected order: LimitOrder, witness claimed_owner: Address) -> bool {
+lock order_owner(protected order: LimitOrder, witness claimed_owner: Address) {
     ckb::require_current_script_args_empty();
     require (ckb::current_role() == 1);
     require (order.owner == claimed_owner);

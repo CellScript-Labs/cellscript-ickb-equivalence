@@ -227,7 +227,7 @@ fn discounted_ickb_value(unoccupied_capacity: u128, accumulated_rate: u128) -> u
     return raw - oversize_fee;
 }
 
-lock receipt_owner(protected receipt: IckbReceipt, witness claimed_owner: Address) -> bool {
+lock receipt_owner(protected receipt: IckbReceipt, witness claimed_owner: Address) {
     ckb::require_current_script_args_empty();
     require ckb::current_role() == CURRENT_ROLE_LOCK;
     require receipt.deposit_quantity > ZERO_U128;
@@ -235,7 +235,7 @@ lock receipt_owner(protected receipt: IckbReceipt, witness claimed_owner: Addres
     true
 }
 
-lock withdrawal_owner(protected request: WithdrawalRequest, witness claimed_owner: Address) -> bool {
+lock withdrawal_owner(protected request: WithdrawalRequest, witness claimed_owner: Address) {
     ckb::require_current_script_args_empty();
     require ckb::current_role() == CURRENT_ROLE_LOCK;
     require request.owner == claimed_owner;
