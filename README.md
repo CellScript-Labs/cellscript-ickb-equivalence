@@ -6,8 +6,13 @@ It is not a marketing benchmark. It is a set of executable specs, fixtures, orig
 
 ## How To Read This Repository
 
-The active `ickb_specs/*.cell` sources use the Edition 2027 authoring-v9
-grammar for CellScript's `0.36` development line: explicit entry-source
+The [0.40 regression baseline](ickb_diff/regression-0.40/README.md) records
+two executions of all 187 cases. Its status is `NOT_PROVEN`. The historical
+production checks continue to use `ickb_diff/matrix.json` and its claim manifest.
+
+The active `ickb_specs/*.cell` sources use the Edition 2027 authoring-v17
+grammar on the `0.40` branch. They use public resource, invariant, action
+and Lock declarations, explicit entry-source
 prefixes, inline named Cell output ports, statement terminators, list commas,
 `new` value construction and `::<...>` calls.
 Bare aggregate targets inherit the invariant scope and explicit views agree with it.
@@ -17,6 +22,8 @@ checks the existing entry/helper inventory (5 tests). This source migration
 does not regenerate the historical transaction matrix, original binaries,
 cycle reports or production-equivalence evidence below. Those records retain
 their stated compiler revision and evidence limits.
+
+## Earlier signature migration
 
 The signature migration used the reference compiler's lossless parser,
 exhaustive semantic AST comparison after explicit source-role elaboration,

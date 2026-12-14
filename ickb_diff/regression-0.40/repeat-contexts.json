@@ -1,0 +1,570 @@
+{
+  "differential: non-empty script args original vs CellScript agree": {
+    "cellscript": "0x86dab1b045e3ade26972b39b0e88c0540c7fa3b78ea433e57bd221aeb879bcfa",
+    "original": "0xb45dc3ab1da0e17ad8614f2eacebb77502ee666d4637dad80332e9743745a0c4"
+  },
+  "differential: deposit phase 1 original vs CellScript agree": {
+    "cellscript": "0x3f9bd84bd30fb3836e5b0adc70bc5ed41d7fda105b08f44e7b25eb32410075ad",
+    "original": "0x9186e0cc65b5011e0be801048c9af5b91c5cb6a7b8f6dffa16f16261bcadc6d6"
+  },
+  "differential: deposit too small original vs CellScript agree": {
+    "cellscript": "0xa3cb6c7dca2d8323e918a2b0c694d731a5c3b0dc6458cc5f62754328e34ecf96",
+    "original": "0x4c890a3916133cb52ff7757dd5e70455754b782c59f74d4536d710fb99bb6ac0"
+  },
+  "differential: deposit too big original vs CellScript agree": {
+    "cellscript": "0x6d74b54bedde0f953e8be3066a013cd1af91b549ea7575e4359ee80c73e4e255",
+    "original": "0xe7e38596e8c87d7d2b74a5abb254c0b4a7e2f7da60f84a031e796ce9edd4e9dc"
+  },
+  "differential: receipt without deposit original vs CellScript agree": {
+    "cellscript": "0xb7839f2404d2443c351a3c5c511fda417ca9de9d009d2d68140780d2a287d926",
+    "original": "0x4bb26e6168bd7bf4361b0e40b4dad017fb77a462595b696165f3d46833ce5476"
+  },
+  "differential: duplicate receipt output original vs CellScript agree": {
+    "cellscript": "0x7064719dae1bcaaa9356d7d4434cc9aa2c93cad096554ec8a3cbce9665b14753",
+    "original": "0xecfb384d820031fefcf02988d11b357ee2eb8c2d506134d6afda658ab7b6d0f6"
+  },
+  "differential: receipt group exact mint original vs CellScript agree": {
+    "cellscript": "0xd14515e96cc4050d8d16091018180676a7db6dac5e9e3ac6b91ce70251d71fd8",
+    "original": "0x6dce661e8fc065f2d5dfaef79a89fd8fc890978b5a97d4ca49fbc7b0db7ab3f7"
+  },
+  "differential: receipt group over-mint original vs CellScript agree": {
+    "cellscript": "0xfd944455848ea8d3c4908522aad2a24ae2e5e9892ecb31407ec01194cfdab066",
+    "original": "0x7d87f30e253f812f65e21790fe2e72c2111169b6f345b909e05bf22d4efd86a3"
+  },
+  "differential: receipt group missing header original vs CellScript agree": {
+    "cellscript": "0x209ed2863ac0b43953b35f8bf44cf0606dce54febdf3a27d1e2667441a7762ba",
+    "original": "0x725f8af91c9585eac5095d5868033da567eb1455714076bb4f66f5555a856dce"
+  },
+  "differential: receipt group wrong accumulated rate original vs CellScript agree": {
+    "cellscript": "0x929e835850ab30825e6a39cdb22dad9c58f7a29da67f15ce41c7615fa3d93cc4",
+    "original": "0xc9ca82586ed2dd50ab3d5cde27f64164524f6874422ad1988015d59e832a6bb0"
+  },
+  "differential: receipt group wrong xUDT args original vs CellScript agree": {
+    "cellscript": "0x0a9ab11d228c37f139360b562e4c1e011b2da66fefbf3c6e1c3f7515df31f574",
+    "original": "0x636528637aaaeb50fbc3bc677767b07de6371e22fc7b228d4d3a875c8b6b84c3"
+  },
+  "differential: receipt group malformed receipt data original vs CellScript agree": {
+    "cellscript": "0x305407fc7c6860f87706a704d4e5b87f6e7edb903f2c2f2a64f1ad108f844c8a",
+    "original": "0x5c472022398d989b5259eb3422f081db685fc34aa7f662511c8a80571f7c70ca"
+  },
+  "differential: receipt group second malformed receipt data original vs CellScript agree": {
+    "cellscript": "0x47045428fccd24a2772676594d3caf9fb1e5bb9e14bf1a9d236a429d0d5dee11",
+    "original": "0xe0a16f62b0b8760559679e219c84a179be85cc457c52554c402f83ebaca5cf5d"
+  },
+  "differential: receipt group missing second input original vs CellScript agree": {
+    "cellscript": "0xd3b8cc080549b0df009fc5bd62a0494dd8755c734c0284bc8b87c6aa6a2dee81",
+    "original": "0xc2e108864391540474c28afd606c12bc2a42650d7d5da2b36ac303b310381b9d"
+  },
+  "differential: receipt group under-mint original vs CellScript agree": {
+    "cellscript": "0x51012e73ce127afe78d5f8f0cba8fd938ee05c7ae48512988f0f009b72f62346",
+    "original": "0xa4a0304f30e16b08881ab7f8210494d4b22c8a2348b6c12b270777827cc43da9"
+  },
+  "differential: mint from receipt original vs CellScript agree": {
+    "cellscript": "0x68607e5f2c3da5d1c3a089bfa7e96970a16516dc5eb20f0766d9a79cf27ffc3e",
+    "original": "0xe3ec173b4a2e5c507121d04117f756c713b65b0b20226477736667f53bc1bd24"
+  },
+  "differential: mint from malformed receipt data original vs CellScript agree": {
+    "cellscript": "0x309dc3eb885d2adf55d732872718d4821b4fe12296cc4e241815d81be3401400",
+    "original": "0xbb71f01424f02b3db9c857d722f1ff69ecf4eb79fbed83ac5a177221668d948c"
+  },
+  "differential: amount inflation original vs CellScript agree": {
+    "cellscript": "0x2025efb6788851e5515f70521150620077ea063d5795045031d4b6643ac9e2fc",
+    "original": "0x695b3d0e3b35b39d5ac706344b83bec5d0de836e8150b5843bb1fa523da1c958"
+  },
+  "differential: amount deflation original vs CellScript agree": {
+    "cellscript": "0x5ae723c307d999c8c80bb177bd70ed2f4c0de23be086c2e96345dc2d6e86d5c9",
+    "original": "0x6a3cb397585058cb80a6bd704a1e9b49984f1ed674df47e211349ec35293ef41"
+  },
+  "differential: wrong xUDT args original vs CellScript agree": {
+    "cellscript": "0x6cf45698d358d0865a1cbf5ab2a58006518f44528f2b4985a7435b6f1a66470f",
+    "original": "0xdbb840065bb5373784d700b7f62407bbd7e51a837c32cecc45b8da767a996156"
+  },
+  "differential: wrong accumulated rate original vs CellScript agree": {
+    "cellscript": "0x989fdeb3a42695d11afcfeae2dbe8759af7c158c6cbe8728c59bc8af7fc78e44",
+    "original": "0x84ebde55311bacd500f3b8edd0b953641ab4fb85ed6700341c1ed5dff437706a"
+  },
+  "differential: missing header dep original vs CellScript agree": {
+    "cellscript": "0x682febd0320c6989ac2f3c2be804d20ac211f2f4127b70668f4aa3edc4b5806e",
+    "original": "0xb256f5a626e258f645fdd1b4a0ff233d6b6ac276400bd5793c94f26374cd3b1a"
+  },
+  "differential: DAO mature withdrawal original vs CellScript agree": {
+    "cellscript": "0x18f4039731741f5714de4e39736f070c341ea3f4dadf4b876c274a736c3e2a0d",
+    "original": "0x6a8d2e184ca3032dd438bf4fbfab88c6d0d8f445d316af9b1de5d9c20dfba758"
+  },
+  "differential: DAO max withdrawal capacity original vs CellScript agree": {
+    "cellscript": "0x0dda53831a856f1ca925e3b7ad196039f20080417d58f8598852f7bf8eabc78d",
+    "original": "0x2f59b7622489a29aad7a2ac0ec2c14dfc224876a47975d4b3c5633f5a90978e1"
+  },
+  "differential: DAO deposit-rate adjusted max withdrawal capacity original vs CellScript agree": {
+    "cellscript": "0xebf693a1d15c53a2ae62d6128b9303bcb653f4c535c6a9622e1f775f9fa4118f",
+    "original": "0x97bc9783482dff22dd28063c1e8d56f17534019dd9ab67196bba9111c9fd5ed7"
+  },
+  "differential: DAO withdraw-rate adjusted max withdrawal capacity original vs CellScript agree": {
+    "cellscript": "0xb3c51b7d55883d41eb09c6b7ed0d16d17b2936c23c07594261a1f914f41eb1da",
+    "original": "0xe63378efdc30fba5062c0cca6faa5249dbef80a6ac4065cdf101dcb2d131105f"
+  },
+  "differential: DAO deposit-rate adjusted over-withdraw capacity original vs CellScript agree": {
+    "cellscript": "0xc4ebbdedbadf09c0133082def1258212d85c054631400e663eb664489bc7184a",
+    "original": "0x5a6eb78d23f2f3bbc944b9deb3cf08f388c8ac0fe90f4195cf785eb58f92b1a5"
+  },
+  "differential: DAO withdraw-rate adjusted over-withdraw capacity original vs CellScript agree": {
+    "cellscript": "0x2e56fe3168caffc5243c765152a3f25b56fffd88a78f8460c7f42cb828252e2e",
+    "original": "0xbe86df06daebc00bc2c093604789702bf939c74eeaeced2516dabfbf519f5554"
+  },
+  "differential: DAO immature withdrawal original vs CellScript agree": {
+    "cellscript": "0xd8a16e586db474d621affa3b116cfdfb96a01c4e92a650b6d78eed7c8b7698cc",
+    "original": "0x612f836e9f6b91780dd22c46529d4d6ffe842bb071814ad2bbbfea04ba744a51"
+  },
+  "differential: DAO wrong deposit accumulated rate original vs CellScript agree": {
+    "cellscript": "0x140c34bf5437a756864d71a90369440f8c734ad4ff21c182be854c4b90ed8a2c",
+    "original": "0x69bcd74bf6cfbcf046cf09d97a734dbfa40c2925d0e4f2eb890dc776c231a124"
+  },
+  "differential: DAO wrong withdraw accumulated rate original vs CellScript agree": {
+    "cellscript": "0x333fbfa7d518cfc6cb426fb38aa567c30bba327384dfb7792195840c773a2282",
+    "original": "0xba33ee81a6ee3a6e3a35a312e3b25854e0d1b921a35f5db57c7b9e247512ed36"
+  },
+  "differential: DAO over-withdraw capacity original vs CellScript agree": {
+    "cellscript": "0x052bcee0599a61a4065e39e5ddfa50e55da2e415170b75284f1c4a2c549bfd7b",
+    "original": "0x4e3e7fd070d8b916a8aaa8d17f38b498f047229e265e82df019a7eab8952525c"
+  },
+  "differential: DAO missing withdraw header original vs CellScript agree": {
+    "cellscript": "0x35498db588d4a315084ce9800ea87f18bc37a3deb1086bea1c159b3d2d95edd3",
+    "original": "0x92527fc299c8a63a50a8822b23b46c55808d5e3000ec2b6d0afa70f7195685e8"
+  },
+  "differential: DAO missing deposit header original vs CellScript agree": {
+    "cellscript": "0x6203c5b05deb62a8936399f38970e605d5a53a9e574fefdfe05c58b079788253",
+    "original": "0x3c557c9a3f9d456f57fd2013ebfd4343c7bbdf95a02ec36b391a8319992ffa9f"
+  },
+  "differential: DAO deposit header index out of bounds original vs CellScript agree": {
+    "cellscript": "0xb5c753fcc389178f23f2ef85db885991be8354adf7837459104456402e7b6b69",
+    "original": "0x2c15e6c5b4fa79fc235620c65c7c67b9dd3fe77e9d8aac0a871ab916e2d527ca"
+  },
+  "differential: DAO withdrawal deposit-data input original vs CellScript agree": {
+    "cellscript": "0x66b3ac32441c5ebaa8079b1b27fd7d81f97d9117c0cd6cd934110fd0377dbd67",
+    "original": "0xbe9c59b135a3f24ac1fee5c703c55455d6aec330bbe18de1030df9694a656265"
+  },
+  "differential: DAO withdrawal malformed input data original vs CellScript agree": {
+    "cellscript": "0x3a1714ec996ad48d3f556982261365be8915b75c447b6110f45da1c26b6efcb6",
+    "original": "0xce99cbfae243c17a02b2ea39447fb5715397b2c32ba56147a923e934eeeab835"
+  },
+  "differential: DAO missing witness input_type original vs CellScript agree": {
+    "cellscript": "0x90efab7410f6bbf93c26d31607a10024f35d2a2315c5d8e1ee440cdb78b9ba45",
+    "original": "0x5fdceda5d3272be4de7b0b75096ab641fe90c3b91b5ca679ade4aefafff94d2b"
+  },
+  "differential: DAO empty witness input_type original vs CellScript agree": {
+    "cellscript": "0xeee63c59394ba58b128ccd5484732d8d66b96ac70b15221ed878bb686f39d189",
+    "original": "0xe5ba2a99362d027f7b91c237ba5d03cd8ca7fffb899ca8a99b509d18c1fb7414"
+  },
+  "differential: DAO short witness input_type original vs CellScript agree": {
+    "cellscript": "0x62571f6ac84dbb0b70c3d732334077145e65ccbe5ae09111181d913802b7408d",
+    "original": "0x4e56d8d2c1d5449d61a5b3023d7890fc8ba74fd07a0e50eebe2b39994ab4ca02"
+  },
+  "differential: DAO long witness input_type original vs CellScript agree": {
+    "cellscript": "0x9625b71d658a1445f0240af90905ea2c23ef1ae89967c2226fe2f548ad9ddd4c",
+    "original": "0xf0d6a5ea886e7155b671f3f92121ad7acf2ecc9bcdbbb3e2fd560d67b8ade1ea"
+  },
+  "differential: DAO wrong deposit header index original vs CellScript agree": {
+    "cellscript": "0x6e47e4fb3ae62f3d88fdab7893e8398b5f436effbef60557f08a775785891e71",
+    "original": "0xfe9d0aad02c21312396d2e5dbd0fae65a52ff6126ff0f9bd4bdfc7cfccc9ef27"
+  },
+  "differential: DAO wrong withdraw committed header original vs CellScript agree": {
+    "cellscript": "0x2bd34342f2ca2630492f3026f5c17788388d3e0166427c200ff47546641edd0e",
+    "original": "0x074797bb51d9d63c50c76a1f95f04c904811d8256303553665bf3872c90eb718"
+  },
+  "differential: valid limit order UDT-to-CKB original vs CellScript agree": {
+    "cellscript": "0x399c167e1111c42111e3f7344f4d8407c58331caf3670920d5b24a0fa829a9a3",
+    "original": "0xe231cc51be587a5ee40f98e07c1c5c67c31dd89755d87c89eb7c7bfbca050360"
+  },
+  "differential: limit order UDT-to-CKB min-match boundary original vs CellScript agree": {
+    "cellscript": "0xbee408d5b73509140e00ace08ed1458e80c7692359c1b7a805518c043adb9e30",
+    "original": "0xfa6985d2714d32cab5e17cc4e1f3ba0586f9031d38d0f98734451e8b7dd0c04a"
+  },
+  "differential: limit order UDT-to-CKB no UDT paid original vs CellScript agree": {
+    "cellscript": "0x6cb888d22743c7621682a7ae2ac733d50db903f314a0a4e159f853db3d8e0c20",
+    "original": "0x38962c2c7a2e9d50aa6a3afb77fd6cb1cd2013f863dddd719a037154031c67c8"
+  },
+  "differential: limit order UDT-to-CKB wrong asset original vs CellScript agree": {
+    "cellscript": "0xa1ad5844783ef94d1b31603fe84cee2a2747b74c2febb07831de41f11c190be1",
+    "original": "0x669f22980c26ffb52068def6bbaf1a42156ba9338eed95a3cdba4739765169e2"
+  },
+  "differential: limit order UDT-to-CKB insufficient match original vs CellScript agree": {
+    "cellscript": "0xdfa7df489e79b698b5ee9907224f569cf7d139013f78031c24752fb344dc2a9b",
+    "original": "0x5262324b3ba2c3a9f81eb18d4e11aa16e69dda66e83da4100b2abf8cf6562cf8"
+  },
+  "differential: limit order UDT-to-CKB underpayment original vs CellScript agree": {
+    "cellscript": "0x88135b383a94c4a6d36164474275b5bec7c2505534e954c8e9213598aad2618c",
+    "original": "0xfdddd64ad58ef663d786370697e1df6bc46a1f7dd1e4979a8c243d66417af40e"
+  },
+  "differential: mint from quantity-two receipt original vs CellScript agree": {
+    "cellscript": "0x6fefbfb2c13f080687fcda6258318431fc65d010022a3c35e0a5291d9b3f8392",
+    "original": "0xcac2ca0a834fa298c0f6f854768c1f613547ee91113995ec91546b85fdb4be65"
+  },
+  "differential: receipt group mixed quantities original vs CellScript agree": {
+    "cellscript": "0x377062f07e1b5fa3be107adc2d0ee3c4bc59723cc802893d1c634bc663e23cfe",
+    "original": "0xd2eb9a7e2ff429d0261883a2a8431b4f75c535f09e9ab9b779956b881deb5b38"
+  },
+  "differential: DAO two-input max withdrawal capacity original vs CellScript agree": {
+    "cellscript": "0xd837aee1358873c02f696ac756db21b03c53cc1e6bcbf31b71017bd870866f42",
+    "original": "0xefd1d3d8afabfe62a0d8ffcc14fd426fd3ef74a3be0ceceb8d1f709c06a1ee88"
+  },
+  "differential: DAO two-input over-withdraw capacity original vs CellScript agree": {
+    "cellscript": "0x7c5d7d4d1e686001ec072c55fa98601e43b126c1e0163a0d44848a6accc60efe",
+    "original": "0xc5a4144c2ee4af6dd13403c443d8af11bd38a01573bff71bbe523b49f2e27ee5"
+  },
+  "differential: DAO two-input mixed deposit-rate max withdrawal capacity original vs CellScript agree": {
+    "cellscript": "0x29fc5c8c68c484735c81538a222b649291060049712c8db6d106e11d08229868",
+    "original": "0x2e92a038e14f80c59bba543773c9031f790b0389ca188b2ea7af38e949c79c10"
+  },
+  "differential: DAO two-input mixed deposit-rate over-withdraw capacity original vs CellScript agree": {
+    "cellscript": "0x17ae097375db0b5fdad6cc5e7aaf00f6b2b45d463f8f814933584ef3a692673a",
+    "original": "0x18894e01129d39255d5c9edddad04e2612db3cd1ecf6c2093b482251396c8c5d"
+  },
+  "differential: DAO two-input mixed withdraw-rate max withdrawal capacity original vs CellScript agree": {
+    "cellscript": "0x0170547524dbd912757d237ba72786f8cd4c4295f9ed2626a80ec5166c541473",
+    "original": "0x2a227d8b6a90f10d8e858a68a9b7fd28ef91cdf750cc303eb8a6a52083baf9e4"
+  },
+  "differential: DAO two-input mixed withdraw-rate over-withdraw capacity original vs CellScript agree": {
+    "cellscript": "0x0c63e44e34ba514207af33ef4246b4a3010fae2345a2111f7f94f33f29adf8ae",
+    "original": "0x42c3dcec12930407934def2cef167aee2044da9b678f7582e332af00bd496129"
+  },
+  "differential: DAO two-input second empty witness input_type original vs CellScript agree": {
+    "cellscript": "0xb5f2c41271bd5a118dfc1634f1ed3d4ad9b725808f4d4bd058803f3b2d7bbfb2",
+    "original": "0xc64474d690f2906663c75d30884ca4ee1eb8317f0fbb219dbe3d4994986e9905"
+  },
+  "differential: DAO two-input second long witness input_type original vs CellScript agree": {
+    "cellscript": "0xec350ccfbd8e3cc5483b82a91dd114b4ded8b9b1d793c06c8b9d00f87402a32d",
+    "original": "0x1f3fe3f41476e6088f2eadefaaaeb918389b499448945e0fa902a478df03e203"
+  },
+  "differential: DAO two-input second missing witness input_type original vs CellScript agree": {
+    "cellscript": "0xc25a5422e299160b8b3061ce8018531a26272cd36361542cb1bd23f6e6e22871",
+    "original": "0xb7bf278cbcd32374aa2fcc9d3df64ae533d07856ca444697d8e390af444c950c"
+  },
+  "differential: DAO two-input second short witness input_type original vs CellScript agree": {
+    "cellscript": "0x0af08a6bb7f16d74a31375d8db4fdc3c6323be8684747c13f149eb22c04582be",
+    "original": "0xcfa5ecc2e988464b66e258e16c491bc678427497f545eef8e5541ed229962c2c"
+  },
+  "differential: DAO two-input second out-of-bounds witness index original vs CellScript agree": {
+    "cellscript": "0x5cec742772690357520f80fefd72efab0bafebc8a92e35172788ae1d5e4a2898",
+    "original": "0x4d9a188e87cd8051178b98c5ec21c41bdccaf72bb958d9d484824745a9f5bec3"
+  },
+  "differential: DAO two-input second withdraw-header witness index original vs CellScript agree": {
+    "cellscript": "0x2aa79202adb83b0cf715013a0a5d1137e225c03a514ff284968f9b96132bd420",
+    "original": "0x0f1e9dd678297cf2c2eb4f6a6970fbbe2279b24d24053e7783d32bb91fb680da"
+  },
+  "differential: DAO three-input max withdrawal capacity original vs CellScript agree": {
+    "cellscript": "0x7bdd560ac9b08032eb77ccdb8460ec81606b627053ecef3afcea025cfc4e16aa",
+    "original": "0x71b2f3146b7144fe0c15ce7be305a7bc2336bad108aa150b058e7b5d353c3cdc"
+  },
+  "differential: DAO three-input over-withdraw capacity original vs CellScript agree": {
+    "cellscript": "0xe540803deccc1d6d765f2a84306abb1e82adebfb557d9735a6b326d4f5b7b62e",
+    "original": "0xaaf059cdf685e23e9c02ab6df6859284bea590e0c2df12149b8477034459dc5d"
+  },
+  "differential: DAO three-input mixed deposit-rate max withdrawal capacity original vs CellScript agree": {
+    "cellscript": "0x113791717a14888c1861a43206bb4d6fa52b8a7528bcf46516476e80e675813d",
+    "original": "0x329c5057b15d6fb7b3ba65626fa7bb4f2642f880792318f147e7c33856e18780"
+  },
+  "differential: DAO three-input mixed deposit-rate over-withdraw capacity original vs CellScript agree": {
+    "cellscript": "0x2edd348748baffbb29001c690ef273e9c21b72569300e343b900e76fb04cd3bc",
+    "original": "0xe35fe496d0b4bece62cdceb8f1d690669ae2cebd77a4c68c4d7efaf386cd0973"
+  },
+  "differential: DAO three-input mixed withdraw-rate max withdrawal capacity original vs CellScript agree": {
+    "cellscript": "0xc6dc3916497b137fdf7005c3f82519b3afd907ab9dbafb1443664e6f7d50cf29",
+    "original": "0xf8e02249bd215fe46c3ea708abd15e9a0c230c618ad0e09af295ff76b31a8329"
+  },
+  "differential: DAO three-input mixed withdraw-rate over-withdraw capacity original vs CellScript agree": {
+    "cellscript": "0xc21247cc8a417f4c16dba4479808ac4a4edac9ab5ecd8e890a9bbb46937e0201",
+    "original": "0x049b25d0c6ba394239471eef997e65ce59c66d87077e5672aefdbe1f9cbecdbc"
+  },
+  "differential: DAO three-input mixed deposit+withdraw-rate max withdrawal capacity original vs CellScript agree": {
+    "cellscript": "0xe2aedb9a8a1723e3a9093fa2729ce4725bcc3b95ad84e7fc50627ae2958cc2a7",
+    "original": "0x623e7d767aa4dfdf63616e7888f5d1024e983a6e8c4aef85ed8533db8a6b90cf"
+  },
+  "differential: DAO three-input mixed deposit+withdraw-rate over-withdraw capacity original vs CellScript agree": {
+    "cellscript": "0xb01900faf3ecb23dc498e9c39fbc8d0db2b45b2685b92ef86dc539185267b64e",
+    "original": "0x3a61798fd737740fd9d70e5d778c1a6a40de177fcde872d848a278f8a83a3383"
+  },
+  "differential: DAO three-input third empty witness input_type original vs CellScript agree": {
+    "cellscript": "0xb30ba9e07e90b684e5ec7729ccd7e9b7a5f3cb04c9bb503b50e318f8a836cf87",
+    "original": "0xa158aa8004940117dda95070e5f4d6d849245740b9f79a633279411d302f4b22"
+  },
+  "differential: DAO three-input third long witness input_type original vs CellScript agree": {
+    "cellscript": "0xeac11702a84cd274643f9cf1d8f952d4d32c04c6c93f40b1bf5f2c59ea9be274",
+    "original": "0x3e04be55e65076f62725f3931959d9caad01cf02562c232f27178f2cf4a935b0"
+  },
+  "differential: DAO three-input third missing witness input_type original vs CellScript agree": {
+    "cellscript": "0x93bc6606f1d2ce6ab34b7f2eca9cd9ce37417e686f956628aecb18769587b3e5",
+    "original": "0x23e067b90012683affd8cec18da79ca1610c96b6e75d0429e0e3850c6a948056"
+  },
+  "differential: DAO three-input third out-of-bounds witness index original vs CellScript agree": {
+    "cellscript": "0xb50dfce3b4e354d2a34e44a64414b27e86a271f22621157a279ae6c002edd246",
+    "original": "0x3e468030ffb83ab0b25fad4590afb5e0c3c195cc3a9bbbc634e5951fe5533344"
+  },
+  "differential: DAO three-input third short witness input_type original vs CellScript agree": {
+    "cellscript": "0xb985ff0a37ee58fe9d29d18836a48c8d5f18812c134732a1a3dba178d25d34d3",
+    "original": "0x5c50cd31ede14d8e6bc55531dd6efc2fedfa63df52b4a5eaac22cc8060d7360d"
+  },
+  "differential: DAO three-input third withdraw-header witness index original vs CellScript agree": {
+    "cellscript": "0x4656b0af75cd050e8ef9fc62723a126b0299dcc88427ac79a7fe11d8fdc8a331",
+    "original": "0x73c6f351b6b4f29210576ff77ef0e8626dbdabd0c76264202b026271647945ee"
+  },
+  "differential: DAO three-input third deposit-data input original vs CellScript agree": {
+    "cellscript": "0xc66242dd3551afa5d6e85ede43c20b1d611979b68b3acce9c43e4a3f4739e72e",
+    "original": "0x8a4feef16f73a0c08f40771e5e2917b82f35dbfc29b098f2bdb773aed63f5486"
+  },
+  "differential: DAO two-input second deposit-data input original vs CellScript agree": {
+    "cellscript": "0x7b0e2171e6380b386608b916a2f3a95ffe574ffc13c15faf64f595153aa969c6",
+    "original": "0x40d0e1342569280b3d12ebbb5718e3b2803e91399c3221afed9a01658061a7e8"
+  },
+  "differential: DAO three-input third malformed input data original vs CellScript agree": {
+    "cellscript": "0x51ac3e313336c46ca0e8c78885c91ed091b7c148460aadcbac1dfdf95697e744",
+    "original": "0x42e6f5440ac1eadefaeb58b10054590aa1fdffa43adb4e8aaa96b607b00fca65"
+  },
+  "differential: DAO two-input second malformed input data original vs CellScript agree": {
+    "cellscript": "0x9f746751b2d92e2f921e71087ca405d8140c104143617697ae80bbd9af73cf06",
+    "original": "0x2f10e3122a9679e5f1b4a4a61ae1be93a218335e9d3f6a9f30dc986c0dbbfc2d"
+  },
+  "differential: limit order UDT-to-CKB wrong master index original vs CellScript agree": {
+    "cellscript": "0x710944a252789d9b95e556e6a470905cdcd4f48fb88939b3c2d36c95c8efae7a",
+    "original": "0x0c798249253964a08ab909b6fdade05f06b9d8a6ae6d824df86fd2377facd971"
+  },
+  "differential: limit order UDT-to-CKB wrong master tx hash original vs CellScript agree": {
+    "cellscript": "0xa2982ed4a20945302e5ee5f6591ac72a0e8bd19d195411689809829882fe76e4",
+    "original": "0x4fdde369a5ed6ede223396d59461a2340816c4600baa9fec7a19e9d01befc990"
+  },
+  "differential: limit order UDT-to-CKB output mint action original vs CellScript agree": {
+    "cellscript": "0xbffe4742ef11f79638016631a0aee21868110d99b5aaeee6e3e3d77dcd56b511",
+    "original": "0xf75ed35901a2eabf93356fd4521e15a1233936e3dbb5a2d6ee311107237a6735"
+  },
+  "differential: limit order UDT-to-CKB output short master OutPoint original vs CellScript agree": {
+    "cellscript": "0x8436f3209c699ccd9c78016eaeea0d85141ae5782c74984f1521c17101a5413c",
+    "original": "0x57b4ae01d13c3e381cfa4491049c50bf6365df44d9817e71ad3576a82de3f2d5"
+  },
+  "differential: limit order UDT-to-CKB input invalid action original vs CellScript agree": {
+    "cellscript": "0x5d2701e45074027a3ae587b297b4b9f03fe3c072d3cf16d837de219f3382a2da",
+    "original": "0x28cbae1a9f2689c33a5941270aeabb26ff077d6af491743cf64019854defee8e"
+  },
+  "differential: limit order UDT-to-CKB input short action original vs CellScript agree": {
+    "cellscript": "0xbc83e7e386d94fd5882a7c453cc4ab0dc73a8f6a5939044584fb112170bc90ba",
+    "original": "0x1c106524e243da6cab076e7afeeca6178576fd467bc6c2851adcd9bf7712316f"
+  },
+  "differential: limit order UDT-to-CKB input absolute match original vs CellScript agree": {
+    "cellscript": "0x36d01d9bc19a99771a55eded2ea59b4488fb0e3eb65d132a9232c9607beb7202",
+    "original": "0xb170404604873e02de9ef1af2bd460bc0db27fb55229c65a7b99b4961a002ccb"
+  },
+  "differential: limit order UDT-to-CKB input wrong master index original vs CellScript agree": {
+    "cellscript": "0x1997c362a474982c11eff95610e0466716acf9bc1a2c413cf4d423a76f25cd6c",
+    "original": "0x8bbaae3cbb73fa5cd18e6c8fa3b3aef57269dbb9b63a74ee758c1778090123a0"
+  },
+  "differential: limit order UDT-to-CKB input wrong master tx hash original vs CellScript agree": {
+    "cellscript": "0xa42cb67d9b2abc6d16a49930fd2641caac088927da0a7fd9dc1f7f0a3b689dc6",
+    "original": "0xe1e8b491eb1f321b14b471813836589f002430fa34ba025bc71bab600d49a5aa"
+  },
+  "differential: limit order UDT-to-CKB missing matching output original vs CellScript agree": {
+    "cellscript": "0xafe4c73c5150a6dc6a918c2308cd760bc2543f1cfa054254708f9e9fcae6872d",
+    "original": "0x45663727f844260012adcec5b6932258fdc9af24b0b3d3270081fdcf78d917fd"
+  },
+  "differential: limit order UDT-to-CKB duplicate matching output original vs CellScript agree": {
+    "cellscript": "0x3c25f6367c1c3ed03c8813621633bd817339b39d91c488e448680bf59bc208d8",
+    "original": "0x859c34250a18f4df4dac3646dbaf0bef9ca7dac0093191dbb55655ee0b813d61"
+  },
+  "differential: DAO three-input second empty witness input_type original vs CellScript agree": {
+    "cellscript": "0x3b9ac9199a4b799ba71d9460106c8644a5d842bbf40f9623427b4a5cb2a20f2e",
+    "original": "0xb099a030ec49464d757b1ee594882ba1df6beae84665a46592a882581bf8def4"
+  },
+  "differential: DAO three-input second long witness input_type original vs CellScript agree": {
+    "cellscript": "0xcfb7e65dc45b081f6178a9705255f6012d4e577039266c986a34c961702a8581",
+    "original": "0x24ccbf0add072f3508aa055d6f875a04565c817bc1a02262c70e16559504a1ce"
+  },
+  "differential: DAO three-input second missing witness input_type original vs CellScript agree": {
+    "cellscript": "0x692cb986ce9621dbf8526acbd0710b99a1dafaf5845a0955f98f097c8c2729be",
+    "original": "0xbd56febdc032e5672a702197645b9da18f87095206234f3cdef8607728059a15"
+  },
+  "differential: DAO three-input second out-of-bounds witness index original vs CellScript agree": {
+    "cellscript": "0x203673c199159b21519da9064f081992b52d5302ff00113a0a5283e63a2085d4",
+    "original": "0x3516dd0b7a3ed1c9da734f2dfcaea7cfe05fe9e171a09134f46073f096b14b1d"
+  },
+  "differential: DAO three-input second short witness input_type original vs CellScript agree": {
+    "cellscript": "0x9f6230b9ad4b914309388dba7e7fbd7692d7f05d2a4cf10be54854fc75155e35",
+    "original": "0x2a9e35a9828eb83cdebacd4f6fc317f9ea11b082be77febbf65172ebc23af8e4"
+  },
+  "differential: DAO three-input second withdraw-header witness index original vs CellScript agree": {
+    "cellscript": "0xe5ce8501012ea44d3c7241efece7b99ed7c61679e8580f7f49cffe89d7be0817",
+    "original": "0x6ec3c4ec2de1888006c5fe40ae1172a256993834c91868a7e7649a5884132dd8"
+  },
+  "differential: limit order UDT-to-CKB missing input type original vs CellScript agree": {
+    "cellscript": "0xfb6d6b959f8fd8f2d1a7afc52f77e0202c153c380ed2fe4721240cb350707413",
+    "original": "0x0ae99ade637c048791132349685e1e6795a9ed77f881b2c885bf39e6eaf55436"
+  },
+  "differential: limit order UDT-to-CKB missing output type original vs CellScript agree": {
+    "cellscript": "0xd725b0d96333fd164b0ab7344699b5a6ef626b920f8e86be59254eeedd89166f",
+    "original": "0x84141cd423e098f32acc77aa6a51c32a36c2b432706ddb462ed144dfc08033d3"
+  },
+  "differential: deposit receipt amount mismatch original vs CellScript agree": {
+    "cellscript": "0xd217fd9d9e44489e02028d66f3b30f24748f84a8429e41e9e5ec24130d51076e",
+    "original": "0xcf55db04f5314a5e86249a528347c183a89f3a235c8dedd745df223b2d6a1c0d"
+  },
+  "differential: deposit receipt quantity mismatch original vs CellScript agree": {
+    "cellscript": "0x2f8b4dcdf5473e069f745469fd3ae09ff02c01f37c5da43b9435431300416ee8",
+    "original": "0x82abc68062f7447a0f0725b384fb13bf428033b3d2eea9f7d1677675bc0af94f"
+  },
+  "differential: deposit missing DAO type original vs CellScript agree": {
+    "cellscript": "0xa4aaf5f0a0ad78f772e536873e73a5d6a4cad3e1479fd3be6f360a2bce3d88b3",
+    "original": "0xb7d842bb119170f147351b15f32de1f0817d5fef6d4c85ec44c424846abe2b45"
+  },
+  "differential: deposit wrong DAO type original vs CellScript agree": {
+    "cellscript": "0xc676434fb6dfb8d9e7582aec28ea95567ae0043ab04bcfa8ba4f526d47bb6e0e",
+    "original": "0x140e714b9471d27cd8accdf3b54e9e416a7c43823e18efaa15faf7880d1d25da"
+  },
+  "differential: deposit wrong iCKB lock original vs CellScript agree": {
+    "cellscript": "0x0921b2f520454eebb643bebfe369293432babdf1dae08edc9a52503760ab0b01",
+    "original": "0xad5e8815448d90040644ed9b540c959b15038f8233efd164c25a5fc8fa19b180"
+  },
+  "differential: deposit nonzero DAO data original vs CellScript agree": {
+    "cellscript": "0x8bd44bd600392ac337cafa5a86d31026c82d2f0d7dd944e0fb7fa182262d5bb9",
+    "original": "0xe2607641011263cdec8dd47004a74c04b9acae76fdb63bb2d4214f7d77a26789"
+  },
+  "differential: deposit short DAO data original vs CellScript agree": {
+    "cellscript": "0xd6c5b1ebcebbbbc45ed0a8d1663e9cb9789fcdfe474afa22080c00afe4d7adaa",
+    "original": "0xc2baae4cde90985524d63795423e9b83122c77910b49eaf6947f7878d12cc5bf"
+  },
+  "differential: deposit receipt short data original vs CellScript agree": {
+    "cellscript": "0x031e8765eed1006dd58b317d94d9a103a01e6b12b3e369e82c66fa14ade13114",
+    "original": "0xe676e1bc196cf981303a235bd61c5177772b7a664457cdb277ea4b083301549f"
+  },
+  "differential: deposit receipt long data original vs CellScript agree": {
+    "cellscript": "0x1cf03013ea66da5b93b0db69e6097fe76fce45561d1c8777a0da50c95581fa43",
+    "original": "0x2c172394e989b5c7498f02ed1fc0abc3ecb94f54444c22b67501939755cd2344"
+  },
+  "differential: mint from long receipt data original vs CellScript agree": {
+    "cellscript": "0x84ade1857b00a058a9210e5c144932cfc1ed065128125d2a28a2910c3356ef99",
+    "original": "0x2fdab95f70c7b5ee8c3f5b11058e5b42a421b2ebd8a3af8eec64622a59902020"
+  },
+  "differential: receipt group long receipt data original vs CellScript agree": {
+    "cellscript": "0x1929cae69f1e0f2d94a620d2786ec2dd2ea3f2ba7bec4407551c2bf872a96cc2",
+    "original": "0xc66f11409985934a130a1151762f6a2ad78fe3d00d83d46b13f576b71514baa8"
+  },
+  "differential: deposit long DAO data original vs CellScript agree": {
+    "cellscript": "0x86633195414a6627a2899ed41b259de1f54d953e2f70b0049b5a5f922086c8ff",
+    "original": "0x737c4742908c63152d5d7ed460bb6859dc7fff661dad2822cb8297eb69ea6870"
+  },
+  "differential: DAO withdrawal long input data original vs CellScript agree": {
+    "cellscript": "0x3cc72753b378f2ed81fccc0f5ef0229c9a452b38d3b7ab3b3c04ba5cd023b74a",
+    "original": "0x90ccb6dcf14fcfc1ed68b499cbf41cb2dba640df5636362287449bc4e029449e"
+  },
+  "differential: DAO three-input third long input data original vs CellScript agree": {
+    "cellscript": "0x3aa708b6612fe3d59957e555deb9be3bd516fa912eb97ae3abce01266566862c",
+    "original": "0x2af3c937406fa359865dc5158364daef615bd1f6aeff4fc9a3ab52cca0f75fbd"
+  },
+  "differential: DAO two-input second long input data original vs CellScript agree": {
+    "cellscript": "0x695d4afc8df0a1bb474a17520a906f08b9b5e5a0985d50fbca41af6ea474730e",
+    "original": "0xd8209cc512f69b0bbcd07ed81ffe35816a62cde82734f83504fa102db5580b67"
+  },
+  "differential: DAO three-input second deposit-data input original vs CellScript agree": {
+    "cellscript": "0x16d208a31022a77da8c639c6d4d3f0c6fae2da850f1e3d15ccbd737a32a4b764",
+    "original": "0x2bf30d8058a82d43a7af3fb5e2676b4595388bdf609fd47bda07e77547be8135"
+  },
+  "differential: DAO three-input second long input data original vs CellScript agree": {
+    "cellscript": "0xfd9a62ad8d949b480bc59d3fb39112106e96c116da413daae0850e270e12df58",
+    "original": "0x16fdcb880666c421dfeb65c5a0a0ec0322db9920c4be15b1cb5b5c81577385ed"
+  },
+  "differential: DAO three-input second malformed input data original vs CellScript agree": {
+    "cellscript": "0x601710f121cc66d5de4cc070a6db2524889556116437baa921d5ac870d88968d",
+    "original": "0xf09f0a95949045af6de229ca513948da849fe26c3536cdb4f069ee74c31fcacb"
+  },
+  "differential: limit order UDT-to-CKB output invalid action original vs CellScript agree": {
+    "cellscript": "0xbefcf499a07d8ba3bf66b30a95fb724aafb4c7954c828e344bf65faba05f3e65",
+    "original": "0x778a265ffb15b88ba7aa3e0fe3e9705a20f63466a51d163f12af16b0d58d6af5"
+  },
+  "differential: limit order UDT-to-CKB output short action original vs CellScript agree": {
+    "cellscript": "0x03f571365d76097c86b68be0aea155cfc3864cd089b28342db95a3a96b62f004",
+    "original": "0xa566bd66433d6abc34c1cc6d5de883fded32ffdc992e692eef9eb669756d1343"
+  },
+  "differential: DAO three-input second mixed deposit+withdraw-rate max withdrawal capacity original vs CellScript agree": {
+    "cellscript": "0x5ea425408abf21f53cde2f60f6cfabeb6ea1b2d6d076cef07bb678a976300d11",
+    "original": "0x2e114e0e703db8d592d270269f8f47f070be8ff3e7f9a18c30d1e5fa08718ace"
+  },
+  "differential: DAO three-input second mixed deposit+withdraw-rate over-withdraw capacity original vs CellScript agree": {
+    "cellscript": "0x59f727abed291f16a0071ef290d390c1c10371e1c1d637af5202ec3839cd09ab",
+    "original": "0xd251cfac31056d9ee72a20a90c20396551dae619ea9c8abe539313114c4405f3"
+  },
+  "differential: DAO three-input second mixed deposit-rate max withdrawal capacity original vs CellScript agree": {
+    "cellscript": "0x06b641db5b5b6f5fe3e29aae8380426c913548d34eb104be3b12d258b289c2a6",
+    "original": "0xd94755e99612e077d79f0ae7d1093454b3264cc2717c44438918477ce7ae0565"
+  },
+  "differential: DAO three-input second mixed deposit-rate over-withdraw capacity original vs CellScript agree": {
+    "cellscript": "0xaf9e427a706bbfd3c1cf75ca0196fb4facee660a43981d8764a75143e5f2376e",
+    "original": "0xa9683f682581d17ca5d4a8b94dba1cbe1ce12500c6ce07b277fcf173ab2f7ea3"
+  },
+  "differential: DAO three-input second mixed withdraw-rate max withdrawal capacity original vs CellScript agree": {
+    "cellscript": "0x3e6ba09aab3abffdede5d339416cb78d3a0eff33f9aa9d564c9994901c4f6ae4",
+    "original": "0x7c5542c8cd6fd62733d4216066b956b74cbc9c2a2200261de56263b89b21bbd6"
+  },
+  "differential: DAO three-input second mixed withdraw-rate over-withdraw capacity original vs CellScript agree": {
+    "cellscript": "0x811555bd873faa24147d6067acd9f2546e01dbca67ea42b6f02bc036a93a95f3",
+    "original": "0x8c7473ae4a4f8d16780ca26bebb6d2989e8caf5b80356d41956dbd357902936a"
+  },
+  "differential: DAO two-input mixed deposit+withdraw-rate max withdrawal capacity original vs CellScript agree": {
+    "cellscript": "0x2cefb42a5e8dbd630b2d50411cd0b15a0dc99f37a6216bb8adb1ef7eb5543693",
+    "original": "0xe4ac1551dfac5da1ae8d3c4cc79511eb15695f2ce0d7e6fdd60007ec01683a95"
+  },
+  "differential: DAO two-input mixed deposit+withdraw-rate over-withdraw capacity original vs CellScript agree": {
+    "cellscript": "0x50caa1eb89c9a2692428cf22d89a3ca16a9cc79b9f60f671804b73158230ef76",
+    "original": "0xaf5fce9c3aec368171a5f9fbc3aa54523ece482132fb8583d8e963bbfd7bab14"
+  },
+  "differential: DAO three-input second mixed deposit-rate plus third mixed withdraw-rate max withdrawal capacity original vs CellScript agree": {
+    "cellscript": "0xb4e897345385421560cf897f8cb1341976cb303b03412efe9155035b71d34d6d",
+    "original": "0x2fb211f8c457c3154baa736150807423be6516459803e6cf407929553e704a9b"
+  },
+  "differential: DAO three-input second mixed deposit-rate plus third mixed withdraw-rate over-withdraw capacity original vs CellScript agree": {
+    "cellscript": "0xfbfa27853d733324960cdc3cbc21708f7be4d81d031a828e6bb75ac24738cc4b",
+    "original": "0x771f34bac46e8ea997e12bf09ddc26c35dbd59ddfc8efd5e8291e6a0373777ab"
+  },
+  "differential: DAO three-input second mixed withdraw-rate plus third mixed deposit-rate max withdrawal capacity original vs CellScript agree": {
+    "cellscript": "0xf08dc378a8c282261543336528503048dfd316ea19e15c301ce7b25629ae247a",
+    "original": "0x0753f1a82322120ad105d46624653fe394941c6011ec2c3e8f4e52fd6399dc26"
+  },
+  "differential: DAO three-input second mixed withdraw-rate plus third mixed deposit-rate over-withdraw capacity original vs CellScript agree": {
+    "cellscript": "0x7ed2303a326142b557960668a66b942b82be5a3baf24ff0db41911ac146747e6",
+    "original": "0xb8d0aa8aabba94037daca489d1222a977a67a4e11ecab42c1e4d522194f846b6"
+  },
+  "differential: limit order UDT-to-CKB input short master OutPoint original vs CellScript agree": {
+    "cellscript": "0x27fd1b466a963ae47ac0c010744dde7a35d4e2a42ae1bdff6c51b4a74106dced",
+    "original": "0x5f0938799c21ace8de38bdcffdf94c0c3f6e533ba769b72e863ac5fd89217420"
+  },
+  "differential: limit order UDT-to-CKB input long trailing data original vs CellScript agree": {
+    "cellscript": "0x2815c92f7357bbfcddae98e2aa227f46ed093bce7e687828d816a8d6fb12e3eb",
+    "original": "0xabe447b55ca6f56b35305324b1e6159a9461c24d053c0f639e0d8d90b7f444bc"
+  },
+  "differential: limit order UDT-to-CKB output long trailing data original vs CellScript agree": {
+    "cellscript": "0x59065f47d94d8a4bb4cd4fd829a0120a5848b9b8351e5725c2ad1262dff2cc81",
+    "original": "0xf2118825d74aeca0901127d77c8a1fb6bbcc72415aa28fdc34487064e706d99f"
+  },
+  "differential: mint from zero-quantity receipt original vs CellScript agree": {
+    "cellscript": "0x0556d03eb2bfdf0b72296381024d042b75757c864f2824cdd0f569d08f21cbaa",
+    "original": "0x8df3b54ca36ffe1538b0c4d62c633cee1cb6c9a100e403371a64335daf6404c2"
+  },
+  "differential: receipt group zero first quantity original vs CellScript agree": {
+    "cellscript": "0xf7e6311e32a35b1d62d50fae4e9077daa67f13f05beae3e794f314bef3345a37",
+    "original": "0xecc1f0cb01fb612646ce882267102a56cbb1a8d1ae81fd2fef16d0b277ba7755"
+  },
+  "differential: xUDT high amount word nonzero original vs CellScript agree": {
+    "cellscript": "0x9be5755f8b167675c157e6e1b5897149f952d2d4c8ea590d872f72f8934cd5b2",
+    "original": "0xf3d54f089d60e406097d6a7f46c7c4b6b978e6ab78939c9066edcfef08df08cc"
+  },
+  "differential: receipt group xUDT high amount word nonzero original vs CellScript agree": {
+    "cellscript": "0x684c8197e9c44948ec2b8c8eb87c07b72f68376e79a6b7c6a5ab6a769bee9c9c",
+    "original": "0xbc9ce95160248880db69a6e91d4c9a0b223610a506c632cbbdbde227c0a9a36f"
+  },
+  "differential: deposit receipt quantity zero original vs CellScript agree": {
+    "cellscript": "0x92825b69283c4d0e8adfb90ab8b8ac3563872f08460d5a621a224602c258b82d",
+    "original": "0x97583cd6f496a6751a6f7120be6bb606d52bbaecc15fb4837d21935a0bf7cb9c"
+  },
+  "differential: receipt group quantity-two receipts original vs CellScript agree": {
+    "cellscript": "0x899c2ba1a1cbbd6bc2917d71758d9b04db6b9af72f210cb4fbed497ae8b50ff2",
+    "original": "0x3836950e8e25a2d725012b9630033954d6ff84041ddcc5cc19745226a9264606"
+  },
+  "differential: receipt group zero-quantity receipts original vs CellScript agree": {
+    "cellscript": "0x39768c116f67a1238b42987444933796b59d9171b1bbf8349e40c798a49cc4ca",
+    "original": "0x77f968349a24bf5ca7cd015e8cf6a18062b34790e7c14a023066dc95f79fb756"
+  }
+}

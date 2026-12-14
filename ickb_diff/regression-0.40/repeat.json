@@ -1,0 +1,12 @@
+{
+  "candidate_matrix_sha256": "0xf96d82f181500b35137f47f9f64b04a8b3dd9f71eb94a193f8e8c13ad624b966",
+  "inputs": {
+    "baseline_matrix_sha256": "0x6cecc82e4ccaa9de955c60be9243cbd696ecf60551209d81df1ce2668f8bb409",
+    "benchmark_commit": "9120a799eec0636f863fc11617a6e5f37bae1505",
+    "cargo_lock_sha256": "0xc5a2558a7399dbb0826aa4cd0210398c088f568533a304428d8dbc4d09edf423",
+    "cellscript_source_commit": "cae740f44ecd1664331f320bfbfec4c02bce860b",
+    "claim_manifest_sha256": "0x034bc6b427522245c9fdbbe900ee1cd40ad23bb77e8eee88c9c1cfc6abbef305"
+  },
+  "runner_sha256": "0x19eeabbb9f6540c7822078720676f87326a29069e9a31237949a8ef85bb1741a",
+  "schema": "cellscript-ickb-candidate-provenance-v1"
+}
