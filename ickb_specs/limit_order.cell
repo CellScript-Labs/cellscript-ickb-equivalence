@@ -1,6 +1,6 @@
 module cellscript::benchmarks::ickb_limit_order;
 
-pub resource LimitOrder has store, create, consume {
+pub resource LimitOrder has store, create, consume, burn {
     ckb_amount: u128,
     udt_amount: u128,
     udt_type_hash: Hash,
@@ -13,7 +13,7 @@ pub resource LimitOrder has store, create, consume {
     owner: Address,
 }
 
-pub resource OrderMaster has store, create, consume {
+pub resource OrderMaster has store, create, consume, burn {
     order_index: u64,
     owner: Address,
 }
@@ -132,8 +132,8 @@ pub action cancel_order(input order: LimitOrder, input master: OrderMaster, witn
     "wrong owner";
     require (master.owner == owner),
     "wrong master owner";
-    consume order;
-    consume master;
+    destroy_singleton_type(order);
+    destroy_singleton_type(master);
 }
 
 fn valid_ratio(ckb_mul: u128, udt_mul: u128) -> bool {

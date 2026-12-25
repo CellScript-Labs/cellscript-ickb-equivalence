@@ -2,7 +2,7 @@ module cellscript::benchmarks::ickb_owned_owner;
 
 const RELATED_DATA_RULE_EXACT_U64_NONZERO: u64 = 2;
 
-pub resource OwnedWithdrawal has store, create, consume {
+pub resource OwnedWithdrawal has store, create, consume, burn {
     request_epoch: u64,
     maturity_epoch: u64,
     owner: Address,
@@ -10,7 +10,7 @@ pub resource OwnedWithdrawal has store, create, consume {
     owner_relative_distance: i32,
 }
 
-pub resource OwnerCell has store, create, consume {
+pub resource OwnerCell has store, create, consume, burn {
     owner: Address,
     owned_index: u64,
     owner_index: u64,
@@ -63,8 +63,8 @@ pub action melt_owned_owner(input owned: OwnedWithdrawal, input owner_cell: Owne
     "owned mismatch";
     require owned.owner_relative_distance == owner_cell.owner_relative_distance,
     "distance mismatch";
-    consume owned;
-    consume owner_cell;
+    destroy_singleton_type(owned);
+    destroy_singleton_type(owner_cell);
 }
 
 pub lock owned_unlock(protected owned: OwnedWithdrawal, protected owner_cell: OwnerCell, lock_args expected_owner_args_hash: Hash,

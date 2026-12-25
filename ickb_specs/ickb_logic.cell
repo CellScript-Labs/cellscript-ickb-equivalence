@@ -20,21 +20,21 @@ const OWNER_MODE_TYPE_ARGS_FLAG: u64 = 2147483648;
 
 const ICKB_OVERSIZE_FEE_DIVISOR: u128 = 10;
 
-pub resource DaoDeposit has store, create, consume {
+pub resource DaoDeposit has store, create, consume, burn {
     unoccupied_capacity: u128,
     occupied_capacity: u128,
     deposit_accumulated_rate: u128,
     logic_hash: Hash,
 }
 
-pub resource IckbReceipt has store, create, consume {
+pub resource IckbReceipt has store, create, consume, burn {
     deposit_quantity: u128,
     deposit_amount: u128,
     deposit_accumulated_rate: u128,
     logic_hash: Hash,
 }
 
-pub resource IckbToken has store, create, consume {
+pub resource IckbToken has store, create, consume, burn {
     amount: u128,
     xudt_args_hash: Hash,
 }
@@ -63,7 +63,7 @@ pub invariant xudt_group_burn_delta {
     assert_delta(group_inputs<IckbToken>.amount, burned);
 }
 
-pub resource WithdrawalRequest has store, create, consume {
+pub resource WithdrawalRequest has store, create, consume, burn {
     burned_ickb: u128,
     deposit_unoccupied_capacity: u128,
     deposit_accumulated_rate: u128,
@@ -213,7 +213,7 @@ pub action redeem_mature(input request: WithdrawalRequest, witness current_epoch
     "immature redeem";
     require owner == request.owner,
     "wrong owner";
-    consume request;
+    destroy_singleton_type(request);
 }
 
 fn discounted_ickb_value(unoccupied_capacity: u128, accumulated_rate: u128) -> u128 {

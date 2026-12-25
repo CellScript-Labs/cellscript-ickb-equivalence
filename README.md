@@ -23,6 +23,12 @@ does not regenerate the historical transaction matrix, original binaries,
 cycle reports or production-equivalence evidence below. Those records retain
 their stated compiler revision and evidence limits.
 
+The 0.40 security follow-up states each retirement as an explicit destruction
+policy: `redeem_mature`, `cancel_order` and `melt_owned_owner` destroy their
+inputs with `destroy_singleton_type`, and a resource that a path converts or
+retires declares `burn`. The compiler accounts for every consumed value on
+each success path; a bare `consume` without a successor is no longer accepted.
+
 ## Earlier signature migration
 
 The signature migration used the reference compiler's lossless parser,
