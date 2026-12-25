@@ -7,8 +7,8 @@ gate still checks the [historical matrix](../matrix.json), its
 
 ## Reproduction
 
-Use a clean [compiler checkout](https://github.com/CellScript-Labs/CellScript/commit/cae740f44ecd1664331f320bfbfec4c02bce860b)
-with its pinned benchmark commit `9120a799eec0636f863fc11617a6e5f37bae1505`.
+Use a clean compiler checkout at `fcd91aa246ba537d6feba70595b44e28a5841189`
+with its pinned benchmark commit `181a0079ec30287afe6ef49bfc643a4190e5df1d`.
 Run the following command twice from the compiler root.
 
 ```sh
@@ -30,11 +30,15 @@ Each run recorded 37 paired accepts and 150 paired rejects. In 144 cases
 the numeric exits differed between original iCKB and CellScript. Rejected
 rows with zero reported cycles do not supply a measured rejection cost.
 
-Against the historical matrix all 187 primary CellScript artifact hashes
-changed, 12 CellScript cycle values changed and four owned-owner normalized
-fixtures changed with their related Type hashes. The two-receipt wrong
-xUDT binding case changed its first CellScript failure from -52 to 48.
-The two groups still fail separately with -52 and 48. The transaction
-reports the first failing group in Script hash order. Original iCKB
-reported 11 in both matrices. The regression test pins the observed error,
-cost and artifact for each case.
+Compared with the previous 0.40 regression, all 187 primary CellScript
+artifact hashes and all 37 measured successful transaction costs changed.
+The original side also executes CellScript harness helpers. Their load
+segments now exclude 128 header bytes each. The original side used 32 fewer
+cycles in 32 single-helper cases and 64 fewer in five two-helper cases.
+The test checks that exact difference against the historical matrix.
+
+Four owned-owner fixtures changed with their related Type hashes. The
+two-receipt wrong xUDT binding case changed its first CellScript failure
+from 48 to -52. The input group returned 48 and the output group returned
+-52 independently. The output group now sorts first by Script hash.
+Original iCKB returned 11 in both regressions. No acceptance outcome changed.
