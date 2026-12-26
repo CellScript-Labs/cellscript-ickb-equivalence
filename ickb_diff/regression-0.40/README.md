@@ -7,8 +7,8 @@ gate still checks the [historical matrix](../matrix.json), its
 
 ## Reproduction
 
-Use a clean compiler checkout at `fcd91aa246ba537d6feba70595b44e28a5841189`
-with its pinned benchmark commit `181a0079ec30287afe6ef49bfc643a4190e5df1d`.
+Use a clean compiler checkout at `3581626c9e3b991f3f291c8fd6a523dee6799476`
+with its pinned benchmark commit `d080bf6594e7fab301dcc9422ace792eadb81cd7`.
 Run the following command twice from the compiler root.
 
 ```sh
@@ -30,8 +30,17 @@ Each run recorded 37 paired accepts and 150 paired rejects. In 144 cases
 the numeric exits differed between original iCKB and CellScript. Rejected
 rows with zero reported cycles do not supply a measured rejection cost.
 
-Compared with the previous 0.40 regression, all 187 primary CellScript
-artifact hashes and all 37 measured successful transaction costs changed.
+Compared with `d080bf6`, tracking candidate ordinals instead of absolute
+output positions changed 65 primary CellScript artifact hashes. Seven
+successful transactions cost 36 more cycles each and one cost 72 more.
+The 57 changed error descriptions differ only in the script hash in their
+documentation URLs. Every acceptance decision and numeric exit stayed the
+same as in that regression.
+
+## Earlier baseline transition
+
+The transition from `181a007` to `d080bf6` changed all 187 primary CellScript
+artifact hashes and all 37 measured successful transaction costs.
 The original side also executes CellScript harness helpers. Their load
 segments now exclude 128 header bytes each. The original side used 32 fewer
 cycles in 32 single-helper cases and 64 fewer in five two-helper cases.

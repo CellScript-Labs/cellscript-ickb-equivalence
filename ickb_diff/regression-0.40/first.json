@@ -1,12 +1,12 @@
 {
-  "candidate_matrix_sha256": "0x67da035d1ec25fde61e55f4509476854ba1d95327c9d6e13c1e33baa2f112a00",
+  "candidate_matrix_sha256": "0x7e04a0f3471833086f445f3fd52abe7793f61465ecbb85337a8a9a56c424925d",
   "inputs": {
     "baseline_matrix_sha256": "0x6cecc82e4ccaa9de955c60be9243cbd696ecf60551209d81df1ce2668f8bb409",
-    "benchmark_commit": "181a0079ec30287afe6ef49bfc643a4190e5df1d",
+    "benchmark_commit": "d080bf6594e7fab301dcc9422ace792eadb81cd7",
     "cargo_lock_sha256": "0x1b1a072885d6451659effca4d120f64bb8de1bc2fcdec72f12a4176352cc1fdd",
-    "cellscript_source_commit": "fcd91aa246ba537d6feba70595b44e28a5841189",
+    "cellscript_source_commit": "3581626c9e3b991f3f291c8fd6a523dee6799476",
     "claim_manifest_sha256": "0x034bc6b427522245c9fdbbe900ee1cd40ad23bb77e8eee88c9c1cfc6abbef305"
   },
-  "runner_sha256": "0xa06d1ecb7557524e88704c5e04dfa6adcccbdc0feb9db8970fb507ac6b66e2fc",
+  "runner_sha256": "0xa24dfd7c32b898fecbaa11319703357e9652f928426ea0602a0d17649bf97363",
   "schema": "cellscript-ickb-candidate-provenance-v1"
 }

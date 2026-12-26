@@ -192,6 +192,11 @@ git diff --check
   output_source, 16, 20, 52)` covers the Limit Order Match bridge where input
   order cells may still encode Mint-relative master distance while output order
   cells must encode Action::Match with absolute master OutPoint bytes.
+  Each eligible target must be claimed exactly once. The scan uses
+  its ordinal among candidates for duplicate detection. Unrelated cells
+  before output 1024 do not impose a position limit. Scans with more than
+  1024 candidates repeat for each additional bitmap window. Transaction
+  positions still determine relative distances.
   `ckb::input_out_point_tx_hash(source)` additionally exposes the full input
   OutPoint transaction hash as an addressable `Hash`, so generated verifiers no
   longer need low-word probes for OutPoint identity.
